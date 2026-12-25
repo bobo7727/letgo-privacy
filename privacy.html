@@ -20,7 +20,7 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <nav><a href="#en">English</a> · <a href="#zh">简体中文</a> · <a href="support.html">Support 支持</a></nav>
 <section id="en" lang="en">
 <h1>LetGo Privacy Policy</h1>
-<p class="meta">effective 24 December 2026 — Developer: 搏 张 (Bo Zhang) — Contact: <a href="https://bobo7727.github.io/letgo-privacy/support.html">https://bobo7727.github.io/letgo-privacy/support.html</a></p>
+<p class="meta">effective 25 December 2026 — Developer: 搏 张 (Bo Zhang) — Contact: <a href="https://bobo7727.github.io/letgo-privacy/support.html">https://bobo7727.github.io/letgo-privacy/support.html</a></p>
 <p><strong>Your records stay on your device.</strong> Your no-contact streak, lists, sealed memories and photos are stored only on your device. We do not receive them. Text you shred is not saved. If you back up your device, the backup may include these records. There are no accounts, no ads, and no analytics or tracking.</p>
 <p><strong>The optional AI companion.</strong> The Comfort tab can chat with an AI. It is off until you agree, and you can withdraw in Settings at any time. Without it, the app shows comfort cards stored on your device.</p>
 <p>When you use the AI chat, the app sends:</p>
@@ -29,7 +29,8 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>the app language;</li>
 <li>a random identifier created for this feature. It is not your Apple ID, device ID or advertising ID.</li>
 </ul>
-<p>These go to our relay server, hosted on Cloudflare. The relay passes the text on to <strong>Alibaba Cloud Model Studio</strong>, whose Qwen model writes the reply. Model Studio processes it on servers <strong>in mainland China</strong>, which may be outside your country. The random identifier is not passed to Alibaba Cloud.</p>
+<p>These go to our relay server, hosted on Cloudflare. The reply is usually written by an open-source AI model running on <strong>Cloudflare</strong> (Workers AI). When the allowance there is used up, or something fails, the same text goes to <strong>DeepSeek</strong>, a Chinese AI company, whose model writes the reply instead. DeepSeek’s servers are <strong>in mainland China</strong>, which may be outside your country. The random identifier is not passed to the AI models or to DeepSeek.</p>
+<p>Versions before 2.1.1 (205) did not ask you about DeepSeek. Messages from those versions are answered by the models on Cloudflare only and are never sent to DeepSeek. Alibaba Cloud, which those versions name, no longer receives any messages from this relay.</p>
 <h2>What our relay keeps</h2>
 <ul>
 <li>Not the text you write. It keeps a one-way fingerprint of each request for about 7 days, so the same request is not answered or charged twice.</li>
@@ -39,7 +40,8 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>Technical logs without message content, such as time, status, message lengths, cost, a random request number, and a keyed, shortened form of the random identifier. They are deleted after at most 7 days.</li>
 </ul>
 <p>Cloudflare, as hosting provider, processes connection data such as your IP address under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
-<p><strong>What Alibaba Cloud does.</strong> Alibaba Cloud handles the text it receives under its own terms. It <a href="https://help.aliyun.com/en/model-studio/privacy-notice">states</a> that it does not use customer data for model training. It may keep prompts and replies for a limited time, and longer where the law or service security requires it.</p>
+<p><strong>What Cloudflare does with the text.</strong> Cloudflare <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">states</a> that Workers AI does not keep prompts and replies after they are no longer needed, and does not use them to train models. It names exceptions, such as legal and safety reasons.</p>
+<p><strong>What DeepSeek does with the text.</strong> DeepSeek handles what it receives under its own <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">terms</a>, and may use it to improve its models. We do not control how long it keeps it. DeepSeek’s own privacy policy does not cover people using other developers’ apps, so for this app, please rely on this page.</p>
 <p><strong>Please don't send</strong> names, phone numbers, addresses, health records or anything else that identifies you or another person.</p>
 <p><strong>The AI is not a person or a professional.</strong> It can be wrong. In an emergency, contact local emergency services or a crisis line.</p>
 <p><strong>Deleting.</strong> Deleting the app removes your records from the device. Withdrawing consent removes the AI access stored on the device; data on the relay expires as described above.</p>
@@ -48,7 +50,7 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 </section>
 <section id="zh" lang="zh-Hans">
 <h1>放下吧 隐私政策</h1>
-<p class="meta">生效日期 2026 年 12 月 24 日 — 开发者：搏 张 — 联系：<a href="https://bobo7727.github.io/letgo-privacy/support.html">https://bobo7727.github.io/letgo-privacy/support.html</a></p>
+<p class="meta">生效日期 2026 年 12 月 25 日 — 开发者：搏 张 — 联系：<a href="https://bobo7727.github.io/letgo-privacy/support.html">https://bobo7727.github.io/letgo-privacy/support.html</a></p>
 <p><strong>你的记录只在你的设备上。</strong> 断联天数、清单、封存的回忆和照片只保存在设备本地，我们收不到。碎纸机里写的内容不会保存。如果你备份设备，备份里可能包含这些记录。没有账号、广告、统计或跟踪。</p>
 <p><strong>可选的 AI 摆渡人。</strong> 摆渡页可以和 AI 聊天。默认关闭，你同意后才启用，可随时在设置里撤回。不启用时显示本机自带的安慰卡片。</p>
 <p>使用 AI 聊天时会发送：</p>
@@ -57,7 +59,8 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>应用语言；</li>
 <li>为该功能生成的随机标识（不是 Apple ID、设备标识或广告标识）。</li>
 </ul>
-<p>这些内容先到我们托管在 Cloudflare 上的中转服务器，中转再把文字发给<strong>阿里云百炼</strong>，由通义千问模型生成回复。百炼在<strong>中国大陆</strong>的服务器处理，可能位于你所在国家或地区之外。随机标识不会发给阿里云。</p>
+<p>这些内容先到我们托管在 Cloudflare 上的中转服务器，回复一般由运行在 <strong>Cloudflare</strong>（Workers AI）上的开源 AI 模型生成。那里的额度用完或出错时，同样的文字会发给 <strong>DeepSeek</strong>（深度求索公司），由它的模型回复。DeepSeek 的服务器在<strong>中国大陆</strong>，可能位于你所在国家或地区之外。随机标识不会发给这些模型或 DeepSeek。</p>
+<p>2.1.1 (205) 之前的版本没有就 DeepSeek 征求过你的同意。从这些版本发出的内容只由 Cloudflare 上的模型回复，不会发给 DeepSeek。这些版本里写到的阿里云，已不再从我们的中转收到任何内容。</p>
 <h2>我们的中转保存什么</h2>
 <ul>
 <li>不保存你写的原文；只保存每次请求的单向指纹，约 7 天，避免重复计费和重复回复。</li>
@@ -67,7 +70,8 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>不含消息内容的技术日志，例如时间、状态、消息长度、费用、随机请求编号，以及经密钥处理并截短的随机标识；最长保留 7 天。</li>
 </ul>
 <p>托管方 Cloudflare 按其<a href="https://www.cloudflare.com/privacypolicy/">隐私政策</a>处理 IP 地址等连接信息。</p>
-<p><strong>阿里云怎么处理。</strong> 阿里云按其自身条款处理收到的文字。其<a href="https://help.aliyun.com/en/model-studio/privacy-notice">官方说明</a>称不会把客户数据用于模型训练；可能在有限时间内保留输入和回复，法律或服务安全需要时会更久。</p>
+<p><strong>Cloudflare 怎么处理这些文字。</strong> Cloudflare <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">说明</a>，Workers AI 在不再需要后不保留输入和回复，也不用它们训练模型；法律、安全等情况除外。</p>
+<p><strong>DeepSeek 怎么处理这些文字。</strong> DeepSeek 按它自己的<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html">条款</a>处理收到的文字，可能用来改进它的模型。它保留多久不由我们控制。DeepSeek 的隐私政策不涵盖使用其他开发者应用的用户，所以就本应用而言，请以本页为准。</p>
 <p><strong>请不要发送</strong>姓名、电话、住址、病历等能认出你或他人的信息。</p>
 <p><strong>AI 不是真人，也不是专业人士</strong>，可能出错。紧急情况请联系当地急救或心理援助热线。</p>
 <p><strong>删除。</strong> 删除应用即删除设备上的记录。撤回同意会删除设备上保存的 AI 访问凭证；中转上的数据按上述期限过期。</p>
