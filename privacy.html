@@ -40,6 +40,12 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>Technical logs without message content, such as time, status, message lengths, cost, a random request number, and a keyed, shortened form of the random identifier. They are deleted after at most 7 days.</li>
 </ul>
 <p>Cloudflare, as hosting provider, processes connection data such as your IP address under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+<p><strong>The optional subscription (LetGo Plus).</strong> Apple handles the payment; we do not receive your name, Apple Account or payment details. If you have subscribed and have agreed to the AI chat, the app sends our relay the purchase record that Apple signed, so that the relay can confirm the subscription. It does so each time the app starts or a purchase, renewal or refund arrives, when you restore purchases, and again when you return to the app or send a message if the relay has not answered yet. It stops one day after the subscription period ends, or as soon as you withdraw your consent. The record contains transaction numbers, dates, the product, the price, your App Store country or region, and a value Apple derives from your device to protect the record. The relay checks it and does not keep it. It keeps:</p>
+<ul>
+<li>a one-way, keyed code for the subscription, whether it is a test purchase, when it ends, whether it was refunded, and when Apple signed the record;</li>
+<li>how many messages the subscription used today, and which installations (random identifiers) use it, because the daily limit is shared by your devices.</li>
+</ul>
+<p>These are deleted about one day after the subscription period ends. The relay’s technical logs also note, next to the shortened installation code, whether a request was counted as free, subscribed or a test purchase; the purchase record and the subscription code are not in the logs. None of this is passed to the AI models or to DeepSeek. Without your consent to the AI chat, the purchase record is not sent.</p>
 <p><strong>What Cloudflare does with the text.</strong> Cloudflare <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">states</a> that Workers AI does not keep prompts and replies after they are no longer needed, and does not use them to train models. It names exceptions, such as legal and safety reasons.</p>
 <p><strong>What DeepSeek does with the text.</strong> DeepSeek handles what it receives under its own <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">terms</a>, and may use it to improve its models. We do not control how long it keeps it. DeepSeek’s own privacy policy does not cover people using other developers’ apps, so for this app, please rely on this page.</p>
 <p><strong>Please don't send</strong> names, phone numbers, addresses, health records or anything else that identifies you or another person.</p>
@@ -70,6 +76,12 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; }
 <li>不含消息内容的技术日志，例如时间、状态、消息长度、费用、随机请求编号，以及经密钥处理并截短的随机标识；最长保留 7 天。</li>
 </ul>
 <p>托管方 Cloudflare 按其<a href="https://www.cloudflare.com/privacypolicy/">隐私政策</a>处理 IP 地址等连接信息。</p>
+<p><strong>可选的订阅（放下吧 Plus）。</strong> 付款由 Apple 处理，我们收不到你的姓名、Apple 账户或付款信息。如果你订阅过，并且同意了 AI 聊天，应用会把 Apple 签名的购买凭证发给我们的中转，用来确认订阅。发送的时候是：每次启动应用，收到购买、续订或退款时，点“恢复购买”时；中转还没答复的话，回到应用或发消息时会再发一次。订阅期结束一天后，或你撤回同意后，就不再发送。凭证里有交易编号、日期、商品、价格、你的 App Store 国家或地区，以及 Apple 为防伪造而根据设备生成的一个校验值。中转核对后不保存凭证，只保存：</p>
+<ul>
+<li>订阅的单向带密钥代码、是否为测试购买、到期时间、是否退款，以及 Apple 签名的时间；</li>
+<li>这个订阅当天用了几条，以及哪些安装（随机标识）在用它，因为每日条数由你的几台设备合用。</li>
+</ul>
+<p>这些信息在订阅期结束约一天后删除。中转的技术日志还会在截短的安装标识旁边，记下一次请求是按免费、订阅还是测试购买计算的；日志里没有购买凭证，也没有订阅代码。以上都不会发给 AI 模型或 DeepSeek。没有同意 AI 聊天时，不会发送购买凭证。</p>
 <p><strong>Cloudflare 怎么处理这些文字。</strong> Cloudflare <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">说明</a>，Workers AI 在不再需要后不保留输入和回复，也不用它们训练模型；法律、安全等情况除外。</p>
 <p><strong>DeepSeek 怎么处理这些文字。</strong> DeepSeek 按它自己的<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html">条款</a>处理收到的文字，可能用来改进它的模型。它保留多久不由我们控制。DeepSeek 的隐私政策不涵盖使用其他开发者应用的用户，所以就本应用而言，请以本页为准。</p>
 <p><strong>请不要发送</strong>姓名、电话、住址、病历等能认出你或他人的信息。</p>
